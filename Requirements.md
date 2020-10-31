@@ -6,9 +6,9 @@ A GUI based application that takes two ASCII text files as input (one being inpu
 
 ## User Queries And Requirements
 
-* The application needs to take text files only as input. It does not need to handle other file formats.
-* The application needs to have a select button to enable the user to select the text file. After the selection, the path of the file should be shown.
-* The application needs to have a button that will display the desired statistics : 
+* The application needs to handle only ASCII text files. 
+* The application needs to have a select button to enable the user to select the text file. After the selection, the path of the file should be displayed.
+* The application needs to have a button that will display the desired statistics of the input file : 
   1. Most frequent word 
   2. Least frequent word
   3. Number of Sentences
