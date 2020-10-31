@@ -15,4 +15,4 @@ A GUI based application that takes two ASCII text files as input (one being inpu
   4. Number of words
 * It should have a button to display the histogram with words on X-axis and corresponding frequency on Y-axis. This plot should not include stopwords.
 * Users should be able to edit the selected file during the process and hence there should be a Refresh button to display the results for the edited file without selecting it again.
-* It should have a button to select another text file for Keywords and then search for all the lines in the first text file if they contain any Keyword from the Keywords text file.
+* It should have a button to select another text file for Keywords and then extracts all the sentences containing the keywords and display those sentences.
