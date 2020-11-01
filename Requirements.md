@@ -20,7 +20,7 @@ A GUI based application that takes two ASCII text files as input (one being inpu
 ### Graph
 * It should have a button to display the histogram with words on X-axis and corresponding frequency on Y-axis. This plot should not include stopwords.
 
-### Modification of file
+### Modification of functionality
 * Users should be able to edit the selected file during the process and hence there should be a Refresh button to display the results for the edited file without selecting it again.
 
 ### Sentences with Keywords
