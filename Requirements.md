@@ -6,7 +6,7 @@ A GUI based application that takes two ASCII text files as input (one being inpu
 
 ## User Queries And Requirements
 
-### INput File
+### Input File
 * The application needs to handle only ASCII text files. 
 * The application needs to have a select button to enable the user to select the text file. After the selection, the path of the file should be displayed.
 
